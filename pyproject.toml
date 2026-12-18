@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toral"
+version = "1.0.0"
+description = "Transfer of ORdinal supervision Across reaL-time detectors for building damage assessment"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "ultralytics==8.3.240",  # the ordinal losses override Ultralytics internals
+    "torch>=2.0",
+    "numpy",
+    "matplotlib",
+    "pyyaml",
+]
+
+[project.optional-dependencies]
+grader = ["transformers"]  # DINOv2 / CLIP features for the TORAL grader
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2603.11557"
+Dataset = "https://huggingface.co/datasets/crumeike/toral-datasets"
+Weights = "https://huggingface.co/crumeike/tornadonet-checkpoints"
+
+[tool.setuptools]
+packages = ["toral"]

@@ -1,0 +1,7 @@
+# Version used for the published runs (read from the trained checkpoints).
+# The ordinal losses override Ultralytics internals; other versions may not be compatible.
+ultralytics==8.3.240
+torch>=2.0
+numpy
+matplotlib
+pyyaml

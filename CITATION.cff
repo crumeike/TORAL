@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or the dataset, please cite the paper."
+title: "TORAL: Transfer of ORdinal supervision Across reaL-time detectors for building damage assessment"
+type: software
+license: AGPL-3.0-only
+repository-code: "https://github.com/crumeike/TORAL"
+authors:
+  - { family-names: Umeike, given-names: Robinson }
+  - { family-names: Pham, given-names: Cuong }
+  - { family-names: Hausen, given-names: Ryan }
+  - { family-names: Dao, given-names: Thang }
+  - { family-names: Crawford, given-names: Shane }
+  - { family-names: Brown-Giammanco, given-names: Tanya }
+  - { family-names: Lemson, given-names: Gerard }
+  - { family-names: van de Lindt, given-names: John }
+  - { family-names: Johnston, given-names: Blythe }
+  - { family-names: Mitschang, given-names: Arik }
+  - { family-names: Do, given-names: Trung }
+preferred-citation:
+  type: article
+  title: "TORAL: Transfer of ORdinal supervision Across reaL-time detectors for building damage assessment"
+  journal: "arXiv preprint arXiv:2603.11557"
+  year: 2026
+  authors:
+    - { family-names: Umeike, given-names: Robinson }
+    - { family-names: Pham, given-names: Cuong }
+    - { family-names: Hausen, given-names: Ryan }
+    - { family-names: Dao, given-names: Thang }
+    - { family-names: Crawford, given-names: Shane }
+    - { family-names: Brown-Giammanco, given-names: Tanya }
+    - { family-names: Lemson, given-names: Gerard }
+    - { family-names: van de Lindt, given-names: John }
+    - { family-names: Johnston, given-names: Blythe }
+    - { family-names: Mitschang, given-names: Arik }
+    - { family-names: Do, given-names: Trung }

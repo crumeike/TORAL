@@ -1,0 +1,10 @@
+# TORAL dataset config. Paths are relative to this file's folder (data/).
+# Place the dataset at data/TORAL/{train,valid,test}/{images,labels} (see data/README.md).
+#
+# Class order follows the label files; it is NOT the damage order (DS0 is index 4).
+train: TORAL/train/images
+val: TORAL/valid/images
+test: TORAL/test/images
+
+nc: 5
+names: ['DS1-Slight', 'DS2-Moderate', 'DS3-Extensive', 'DS4-Complete', 'DS0-Undamaged']
