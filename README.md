@@ -1,6 +1,6 @@
 <div align="center">
 
-# TORAL
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/crumeike/toral-app/main/docs/assets/toral-wordmark-dark.png"><img src="https://raw.githubusercontent.com/crumeike/toral-app/main/docs/assets/toral-wordmark-light.png" height="52" alt="TORAL"></picture></h1>
 
 ### Transfer of ORdinal supervision Across reaL-time detectors for building damage assessment
 
